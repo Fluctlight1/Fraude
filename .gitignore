@@ -1,0 +1,18 @@
+# Datasets (no subir a GitHub - >100MB)
+*.csv
+*.parquet
+!sample_*.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Editor
+.vscode/
+.idea/
+.claude/
+
+# Sistema
+.DS_Store
